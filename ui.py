@@ -1,8 +1,9 @@
 import pygame
 import config
 
+
 class BoothUI:
-    """Pygame presentation layerfor live viewfinder, overlays, and strip review."""
+    """Pygame presentation layer for live viewfinder, overlays, and strip review."""
 
     def __init__(self, screen: pygame.Surface):
         self.screen = screen
@@ -12,10 +13,7 @@ class BoothUI:
         self.font_small = pygame.font.SysFont("sans", 26, bold=True)
 
     def _fit_surface(
-            self,
-            surface: pygame.Surface,
-            max_w: int | None = None,
-            max_h: int | None = None
+        self, surface: pygame.Surface, max_w: int | None = None, max_h: int | None = None
     ) -> tuple[pygame.Surface, tuple[int, int]]:
         """Scales an image proportionally to fit within target bounds."""
         target_w = max_w or self.width
@@ -28,12 +26,12 @@ class BoothUI:
         return scaled, pos
 
     def draw_preview(
-            self,
-            frame: pygame.Surface | None,
-            countdown: int | None = None,
-            shot_progress: tuple[int, int] | None = None,
-            status_text: str = "Press SPACE or Tap Screen for 4-Photo Strip",
-            mirror: bool = True
+        self,
+        frame: pygame.Surface | None,
+        countdown: int | None = None,
+        shot_progress: tuple[int, int] | None = None,
+        status_text: str = "Press SPACE or Tap Screen for 4-Photo Strip",
+        mirror: bool = True,
     ) -> None:
         self.screen.fill(config.BG_COLOR)
 
@@ -69,10 +67,10 @@ class BoothUI:
         pygame.draw.circle(badge, (0, 0, 0, 160), (110, 110), 105)
         pygame.draw.circle(badge, (*config.ACCENT_COLOR, 230), (110, 110), 105, width=6)
         self.screen.blit(badge, badge.get_rect(center=(self.width // 2, self.height // 2)))
-    
+
         label = self.font_large.render(str(number), True, config.TEXT_COLOR)
         self.screen.blit(label, label.get_rect(center=(self.width // 2, self.height // 2)))
-        
+
     def _draw_bottom_banner(self, text: str) -> None:
         banner = pygame.Surface((self.width, 72), pygame.SRCALPHA)
         banner.fill((0, 0, 0, 175))
@@ -97,7 +95,7 @@ class BoothUI:
         )
         self.screen.blit(scaled, (x, 20))
         self._draw_bottom_banner("Strip Saved! Ready for next session shortly...")
-    
+
     def draw_error(self, message: str) -> None:
         self.screen.fill(config.BG_COLOR)
         title = self.font_medium.render("Photobooth Error", True, config.ACCENT_COLOR)
