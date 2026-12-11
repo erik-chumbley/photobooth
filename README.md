@@ -1,6 +1,13 @@
 # Photobooth
 This is a photobooth application built for a Raspberry Pi 4B using a Canon Powershot G9.
 
+### Project To-do List
+* ~~config.py~~
+* ~~camera.py~~
+* processor.py
+* ui.py
+* main.py
+
 ### Setup
 Run the following commands to get started:
 ```
@@ -17,6 +24,14 @@ source .venv/bin/activate
 
 # 3. Install Python packages inside the venv
 pip install -r requirements.txt
+```
+
+### Running the Photobooth
+Connect the Canon PowerShot G9 via mini-USB, turn the camera on, activate the virtual environment, and launch main.py:
+```
+cd ~/pi_photobooth
+source venv/bin/activate
+python main.py
 ```
 
 ### Canon PowerShot G9 Hardware Note:
