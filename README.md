@@ -4,11 +4,11 @@ This is a photobooth application built for a Raspberry Pi 4B using a Canon Power
 ### Project To-do List
 * ~~config.py~~
 * ~~camera.py~~
-* processor.py
+* ~~processor.py~~
 * ui.py
 * main.py
 
-### Setup
+## Setup
 Run the following commands to get started:
 ```
 # 1. Install system libraries for gphoto2 and Pygame (SDL2)
@@ -26,7 +26,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### Running the Photobooth
+## Running the Photobooth
 Connect the Canon PowerShot G9 via mini-USB, turn the camera on, activate the virtual environment, and launch main.py:
 ```
 cd ~/pi_photobooth
