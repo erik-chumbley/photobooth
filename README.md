@@ -5,7 +5,7 @@ This is a photobooth application built for a Raspberry Pi 4B using a Canon Power
 * ~~config.py~~
 * ~~camera.py~~
 * ~~processor.py~~
-* ui.py
+* ~~ui.py~~
 * main.py
 
 ## Setup
