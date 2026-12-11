@@ -1,4 +1,5 @@
 colorzero==2.0
+gphoto2==2.6.4
 gpiozero==2.0.1.post3
 lgpio==0.2.2.0
 pillow==13.0.0
