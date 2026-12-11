@@ -1,0 +1,6 @@
+colorzero==2.0
+gpiozero==2.0.1.post3
+lgpio==0.2.2.0
+pillow==13.0.0
+pygame==2.6.1
+setuptools==84.2.1
